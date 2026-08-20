@@ -1,0 +1,32 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1004422,
+    "appName": "Blind Interval Timer",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "Jan",
+    "description": "Blind haptic workout interval timer with auto-dimming"
+  },
+  "permissions": ["data:os.device.info"],
+  "runtime": {
+    "apiVersion": { "compatible": "2.1.0", "target": "2.1.0", "minVersion": "2.1" }
+  },
+  "targets": {
+    "PikeW": {
+      "module": {
+        "page": { "pages": ["page/index.page"] }
+      },
+      "platforms": [{ "name": "PikeW", "deviceSource": 11206915 }]
+    }
+  },
+  "i18n": {
+    "en-US": { "appName": "Blind Interval Timer" },
+    "de-DE": { "appName": "Blind Interval Timer" }
+  },
+  "defaultLanguage": "en-US"
+}
